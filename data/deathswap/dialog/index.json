@@ -54,7 +54,7 @@
             "label": {"text":"Docs","color":"yellow"},
             "action":{
                 "type": "open_url",
-                "url": "https://vipvincent-docs.pages.dev/deathswap/"
+                "url": "https://docs.vipvincent.com/deathswap/"
             }
         },
         {

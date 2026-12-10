@@ -46,7 +46,7 @@ execute if score *language deathswap.setting matches 1 run tellraw @s [\
     {\
         text: "[Docs] ",color: yellow,\
         click_event: {\
-            action: open_url,url: "https://vipvincent-docs.pages.dev/en/deathswap/" \
+            action: open_url,url: "https://docs.vipvincent.com/en/deathswap/" \
         },\
         hover_event:{\
             action: show_text,value: [\
@@ -128,7 +128,7 @@ execute if score *language deathswap.setting matches 2 run tellraw @s [\
     {\
         text: "[Docs] ",color: yellow,\
         click_event: {\
-            action: open_url,url: "https://vipvincent-docs.pages.dev/zh-tw/deathswap/" \
+            action: open_url,url: "https://docs.vipvincent.com/zh-tw/deathswap/" \
         },\
         hover_event:{\
             action: show_text,value: [\
